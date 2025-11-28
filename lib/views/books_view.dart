@@ -82,9 +82,22 @@ class _BooksViewState extends State<BooksView> {
     return Scaffold(
       backgroundColor: const Color(0xFF1A1A2E),
       appBar: AppBar(
-        title: const Text(
-          '📚 Mi Biblioteca',
-          style: TextStyle(fontWeight: FontWeight.bold, fontSize: 22),
+        title: const Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              '📚 La Biblioteca de Eduardo',
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20),
+            ),
+            Text(
+              'Mi biblioteca personal',
+              style: TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.normal,
+                color: Colors.white70,
+              ),
+            ),
+          ],
         ),
         backgroundColor: const Color(0xFF16213E),
         foregroundColor: Colors.white,

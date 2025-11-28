@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Mi Biblioteca',
+      title: 'La Biblioteca de Eduardo',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
